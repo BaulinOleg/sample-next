@@ -1,0 +1,58 @@
+.accordion {
+  border-bottom: var(--border);
+}
+
+.example,
+.code {
+  border-top: var(--border);
+  border-bottom: none;
+}
+
+.accordionTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 1rem;
+  padding: 1rem 1rem 1rem 0;
+  cursor: pointer;
+}
+
+.example .accordionTitle {
+  justify-content: end;
+}
+
+.accordionTitle h3 {
+  text-align: start;
+  margin-bottom: 0;
+}
+
+.accordionTitle img {
+  transition: transform 0.3s ease;
+  transform: rotate(-45deg);
+}
+
+.accordion[open] .accordionTitle img {
+  transform: rotate(0deg);
+}
+
+.code img {
+  transition: transform 0.3s ease;
+  transform: rotate(0);
+}
+
+.accordionBody {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.75rem;
+  padding-bottom: 1.5rem;
+}
+
+.accordionBody a {
+  padding-block: 0.25em;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .accordionBody a:hover {
+    color: var(--color-accent);
+  }
+}

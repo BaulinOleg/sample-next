@@ -1,0 +1,12 @@
+.hero {
+  padding-bottom: 2rem;
+}
+
+.hero h1 {
+  padding-top: 2em;
+}
+
+.heroText {
+  font-size: clamp(1rem, 0.9688rem + 0.1563vw, 1.125rem);
+  color: var(--color-accent);
+}
